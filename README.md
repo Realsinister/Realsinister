@@ -18,6 +18,24 @@
 
 ---
 
+<!-- Latest Development Spotlight -->
+<div align="center">
+  <h3>🔥 Latest Breakthrough: <a href="https://realsinister.github.io/epc-solar-landing-page/">EPC Solar Engine (v0.4.0)</a></h3>
+  <p>
+    <i>I've just shipped a natively compiled desktop powerhouse that transforms how utility-scale EPCs make multi-million-dollar hardware decisions. It merges ISO-compliant Lifecycle Assessments (LCA) with Dynamic MCDA algorithms to guarantee peak market diversity and maximum financial yield. Fully standalone, zero cloud dependency.</i>
+  </p>
+  <p>
+    <a href="https://realsinister.github.io/epc-solar-landing-page/" target="_blank">
+      <img src="https://img.shields.io/badge/🚀_Explore_Website-0f172a?style=for-the-badge" alt="Live Website" />
+    </a>
+    <a href="https://github.com/Realsinister/epc-solar-engine" target="_blank">
+      <img src="https://img.shields.io/badge/💻_GitHub_Repo-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repository" />
+    </a>
+  </p>
+</div>
+
+---
+
 ## ⚡ About Me
 
 I am an **AI Solutions Architect & Energy Systems Engineer**, combining a deep domain expertise in renewable energy (LCA, BESS, Grid Decarbonization) with rigorous software and data engineering. I obsess over eliminating manual friction and translating complex hardware physics into scalable, AI-driven automation. 
@@ -45,10 +63,10 @@ I am an **AI Solutions Architect & Energy Systems Engineer**, combining a deep d
       • Prompt Engineering<br>
     </td>
     <td valign="top">
-      • Python / FastAPI<br>
-      • PostgreSQL / SQL<br>
+      • Python (NumPy, Pandas)<br>
+      • FastAPI / PostgreSQL<br>
       • PyArrow / ETL Pipelines<br>
-      • Database Architecture<br>
+      • Matplotlib / Plotly<br>
     </td>
     <td valign="top">
       • BESS & PV Modeling<br>
@@ -58,7 +76,7 @@ I am an **AI Solutions Architect & Energy Systems Engineer**, combining a deep d
     </td>
     <td valign="top">
       • Git & CI/CD<br>
-      • Pytest & Error Handling<br>
+      • PyTest (TDD) & Observability<br>
       • MATLAB / PVsyst<br>
       • Excel VBA (Macros)<br>
     </td>
@@ -69,8 +87,8 @@ I am an **AI Solutions Architect & Energy Systems Engineer**, combining a deep d
 
 ## 💻 Featured Portfolio Work
 
-### [EPC Solar Engine](https://github.com/Realsinister/epc-solar-landing-page) | *Lead Architect & Engineer*
-*A next-generation PV Module MCDA and Executive Financial Optimizer.*
+### [EPC Solar Engine](https://github.com/Realsinister/epc-solar-engine) | *Lead Architect & Engineer*
+*A natively compiled desktop PV Module MCDA and Executive Financial Optimizer.*
 - **System Architecture:** Engineered a commercial-grade, natively compiled (`.exe`) desktop analytics application from scratch using Python/FastAPI.
 - **AI Automation:** Integrated Multi-Agent Systems to ingest and structure specifications from 100+ unstructured manufacturer PDFs, reducing manual workflows by 60%.
 - **Decision Engine:** Built a proprietary Multi-Criteria Decision Analysis (MCDA) logic evaluating complex Eco/Cost/Tech trade-offs for utility-scale solar EPCs, leveraging **NumPy** for zero-latency vectorized mathematics.
@@ -96,5 +114,5 @@ I am an **AI Solutions Architect & Energy Systems Engineer**, combining a deep d
 
 <p align="center">
   <i>Open to roles in <b>AI Solutions Architecture, Product Engineering, and Technical Solutions</b> within the Energy Tech sector.</i><br>
-  <b><a href="mailto:yashg00753@gmail.com">Let's build something impactful together.</a></b>
+  <b><a href="mailto:yashg00753@gmail.com">📩 Email me to discuss these roles or build something impactful together!</a></b>
 </p>
